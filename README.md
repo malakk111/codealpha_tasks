@@ -1,4 +1,4 @@
-\# IMDb Top 250 Movies Scraper 🎬
+\# IMDb Top 250 Movies Scraper 
 
 
 
@@ -6,7 +6,7 @@ This task is part of the CodeAlpha Internship.
 
 
 
-\## 📌 What I did
+\##  What I did
 
 \- Scraped IMDb's Top 250 movies
 
@@ -18,13 +18,13 @@ This task is part of the CodeAlpha Internship.
 
 
 
-\## 📁 File
+\##  File
 
 \- `IMDb\_Top\_250\_movies.ipynb`: Jupyter Notebook containing all code
 
 
 
-\## 🚀 Tools Used
+\##  Tools Used
 
 \- Python
 
