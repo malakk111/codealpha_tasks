@@ -21,7 +21,7 @@ The notebook performs the following tasks:
 
 ---
 
-## 🗂 File Structure
+##  File Structure
 
 | File Name                  | Description                                                   |
 |----------------------------|---------------------------------------------------------------|
@@ -64,6 +64,7 @@ Here’s a preview of the dataset created:
 - Build a basic recommender system using scraped data
 
 ---
+
 
 
 
