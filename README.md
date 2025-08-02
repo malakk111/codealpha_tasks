@@ -1,40 +1,69 @@
-\# IMDb Top 250 Movies Scraper 
+#  IMDb Top 250 Movies Scraper  
+**CodeAlpha Internship – Web Scraping Task**
 
+This project demonstrates web scraping using Python to collect data from IMDb’s Top 250 Movies list. The objective is to extract key movie information and organize it into a structured dataset suitable for analysis, visualization, or integration into other applications like recommendation systems.
 
+---
 
-This task is part of the CodeAlpha Internship.
+##  Project Overview
 
+The notebook performs the following tasks:
 
+- Accesses IMDb's Top 250 Movies page
+- Extracts the following attributes:
+  - 🎖️ Rank
+  - 🎬 Title
+  - 📅 Release Year
+  - ⭐ IMDb Rating
+  - 🔗 Movie URL
+- Stores the results in a **Pandas DataFrame**
+- Exports the dataset to a **CSV file**
 
-\##  What I did
+---
 
-\- Scraped IMDb's Top 250 movies
+## 🗂 File Structure
 
-\- Collected: Rank, Title, Year, Rating, URL
+| File Name                  | Description                                                   |
+|----------------------------|---------------------------------------------------------------|
+| `IMDb_Top_250_movies.ipynb` | Jupyter Notebook containing web scraping code and CSV export |
 
-\- Used BeautifulSoup, Requests, and Pandas
+---
 
-\- Exported data to CSV for analysis
+##  Tools & Libraries
 
+- **Python 3**
+- `requests` – Fetches IMDb web page content  
+- `BeautifulSoup (bs4)` – Parses HTML structure  
+- `pandas` – Structures data and exports to CSV  
+- `numpy` – Minor array operations  
 
+---
 
-\##  File
+##  Sample Output
 
-\- `IMDb\_Top\_250\_movies.ipynb`: Jupyter Notebook containing all code
+Here’s a preview of the dataset created:
 
+| Rank | Title                     | Year | Rating | URL                                   |
+|------|---------------------------|------|--------|----------------------------------------|
+| 1    | The Shawshank Redemption  | 1994 | 9.2    | https://www.imdb.com/title/tt0111161/ |
+| 2    | The Godfather             | 1972 | 9.1    | https://www.imdb.com/title/tt0068646/ |
+| ...  | ...                       | ...  | ...    | ...                                    |
 
+---
 
-\##  Tools Used
+##  Source
 
-\- Python
+- [IMDb Top 250 Movies](https://www.imdb.com/chart/top/)
 
-\- Jupyter Notebook
+---
 
-\- BeautifulSoup
+##  Future Enhancements
 
-\- Requests
+- Include genres, directors, or runtime by scraping movie detail pages  
+- Visualize ratings distribution or trends by year  
+- Build a basic recommender system using scraped data
 
-\- Pandas
+---
 
 
 
